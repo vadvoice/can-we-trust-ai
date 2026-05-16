@@ -1,0 +1,21 @@
+{
+  "name": "can-we-trust-ai-film",
+  "description": "Short-form video scripting skills and agents for Claude Code",
+  "version": "1.0.0",
+  "owner": {
+    "name": "can-we-trust-ai"
+  },
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "ai-film-script",
+      "source": "ai-film-script",
+      "description": "15s scripts, motion effects, scene transitions, quality gate",
+      "version": "1.0.0",
+      "category": "creative",
+      "tags": ["video", "script", "reels", "tiktok", "shorts"]
+    }
+  ]
+}

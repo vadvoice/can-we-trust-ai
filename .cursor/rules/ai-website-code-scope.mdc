@@ -1,0 +1,21 @@
+---
+description: Apply ai-website engineering standards to code files
+globs: "{apps,packages}/**/*.{ts,tsx,js,jsx,mjs,cjs,json}"
+alwaysApply: false
+---
+
+# AI Website Engineering Standards
+
+When working in `apps/*` or `packages/*`, follow `ai-website` standards.
+
+Implementation rules:
+- Client stack is Next.js + Tailwind + HeroUI with performance-focused UX.
+- API stack is Deno with MVC boundaries (controller -> service -> model/repository).
+- Validate request/response contracts with shared Valibot schemas.
+- Prefer runtime-neutral shared code in `packages/shared`.
+- Cover new critical behavior with Vitest.
+
+Security rules:
+- Validate all external input at boundaries.
+- Enforce upload mime/size limits and safe error output.
+- Never expose or log secrets.

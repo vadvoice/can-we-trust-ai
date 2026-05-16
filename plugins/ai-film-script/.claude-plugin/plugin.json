@@ -1,0 +1,9 @@
+{
+  "name": "ai-film-script",
+  "description": "Short-form video scripting: 15s scripts, motion effects, scene transitions, and quality gate for social campaigns.",
+  "version": "1.0.0",
+  "author": {
+    "name": "can-we-trust-ai"
+  },
+  "license": "MIT"
+}

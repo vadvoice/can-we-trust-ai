@@ -1,0 +1,20 @@
+---
+description: Route between video and website instruction packs
+alwaysApply: true
+---
+
+# Repo Task Routing Context
+
+This repository contains two instruction domains:
+- Video scripting domain: `ai-film-script/`
+- Website engineering domain: `ai-website/`
+
+Routing guidance:
+- If task is about scripts, hooks, scenes, pacing, retention, or CTA, use `ai-film-script` docs and playbooks.
+- If task is about implementation, architecture, API/client, validation, tests, or deployment, use `ai-website` docs.
+- If intent is unclear, ask one concise clarification.
+
+Default expectations:
+- Keep outputs concise and actionable.
+- Reuse existing repository conventions before creating new ones.
+- Prefer one source of truth per domain; avoid duplicating policy text across files.
